@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+task2_object_search/output/*.jpg
+task2_object_search/output/*.jpeg
+task2_object_search/output/*.png
